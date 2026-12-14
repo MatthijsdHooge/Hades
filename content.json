@@ -1,0 +1,138 @@
+{
+  "categories": [
+    {
+      "id": "spyware",
+      "order": 1,
+      "nl": "Spyware en bloatware",
+      "en": "Spyware and bloatware"
+    },
+    {
+      "id": "apps",
+      "order": 2,
+      "nl": "Veilige apps",
+      "en": "Safe apps"
+    },
+    {
+      "id": "phones",
+      "order": 3,
+      "nl": "Telefoons",
+      "en": "Phones"
+    },
+    {
+      "id": "computers",
+      "order": 4,
+      "nl": "Computers",
+      "en": "Computers"
+    },
+    {
+      "id": "privacy",
+      "order": 5,
+      "nl": "Privacy",
+      "en": "Privacy"
+    },
+    {
+      "id": "email",
+      "order": 6,
+      "nl": "E-mail",
+      "en": "Email"
+    }
+  ],
+  "articles": [
+    {
+      "id": "safetycore",
+      "order": 6,
+      "date": "2026-12-12",
+      "nl": {
+        "title": "Wat is Android System SafetyCore?",
+        "summary": "Een Google-onderdeel dat zonder veel uitleg op Android-telefoons verscheen.",
+        "body": "Android System SafetyCore is een systeemdienst van Google voor Android 9 en nieuwer. Apps kunnen er veiligheidsfuncties mee bouwen, zoals het wazig maken van mogelijke naaktbeelden in Google Berichten.\n\n## Kijkt het mee?\n\nVolgens Google gebeurt de controle alleen op je toestel en worden de beelden en resultaten niet met Google gedeeld. De dienst werkt pas wanneer een app erom vraagt.\n\n## Bron\n\n[Uitleg van Google](https://support.google.com/product-documentation/answer/16001929)"
+      },
+      "en": {
+        "title": "What is Android System SafetyCore?",
+        "summary": "A Google component that appeared on Android phones without much explanation.",
+        "body": "Android System SafetyCore is a Google system service for Android 9 and newer. Apps use it to build safety features, such as blurring possible nude images in Google Messages.\n\n## Is it watching me?\n\nAccording to Google, the check happens only on your device and the images and results are not shared with Google. The service only works when an app asks for it.\n\n## Source\n\n[Google's explanation](https://support.google.com/product-documentation/answer/16001929)"
+      },
+      "cat": "phones"
+    },
+    {
+      "id": "defender",
+      "order": 5,
+      "date": "2026-12-12",
+      "nl": {
+        "title": "Stuurt Microsoft Defender je bestanden door?",
+        "summary": "Automatisch voorbeelden verzenden: wat het doet en hoe je het uitzet.",
+        "body": "Defender kan verdachte bestanden naar Microsoft sturen om ze te onderzoeken. Standaard gebeurt dat automatisch voor bestanden die zelden persoonlijke gegevens bevatten, zoals .exe, .dll en .bat. Bevat een bestand waarschijnlijk persoonlijke gegevens, dan vraagt Windows eerst toestemming.\n\n## Uitzetten\n\n- Open Windows-beveiliging.\n- Kies Virus- en bedreigingsbeveiliging, daarna Instellingen beheren.\n- Zet Automatisch voorbeelden verzenden uit.\n\nLet op: je bent dan minder goed beschermd tegen nieuwe malware.\n\n## Bron\n\n[Microsoft Learn](https://learn.microsoft.com/en-us/defender-endpoint/cloud-protection-microsoft-antivirus-sample-submission)"
+      },
+      "en": {
+        "title": "Does Microsoft Defender send your files away?",
+        "summary": "Automatic sample submission: what it does and how to turn it off.",
+        "body": "Defender can send suspicious files to Microsoft for analysis. By default this happens automatically for files that rarely contain personal data, such as .exe, .dll and .bat. If a file is likely to contain personal data, Windows asks you first.\n\n## Turn it off\n\n- Open Windows Security.\n- Choose Virus & threat protection, then Manage settings.\n- Turn off Automatic sample submission.\n\nBe aware that you are then less protected against new malware.\n\n## Source\n\n[Microsoft Learn](https://learn.microsoft.com/en-us/defender-endpoint/cloud-protection-microsoft-antivirus-sample-submission)"
+      },
+      "cat": "computers"
+    },
+    {
+      "id": "google-privacy",
+      "order": 4,
+      "date": "2026-12-12",
+      "nl": {
+        "title": "Google en je Gmail en foto's sinds 16 oktober 2026",
+        "summary": "Wat de nieuwe privacyverklaring wel en niet zegt.",
+        "body": "Op 16 oktober 2026 paste Google zijn privacyverklaring aan. Inhoud uit Gmail, Drive en Foto's kan nu meespelen bij gepersonaliseerde advertenties, maar alleen als je die diensten zelf koppelt aan AI-functies zoals Personal Intelligence.\n\n## In België\n\nPersonal Intelligence is op dit moment niet beschikbaar in de Europese Economische Ruimte, en dus niet in België. Controleer dit opnieuw als Google de functie hier invoert.\n\n## Bron\n\n[gHacks over de wijziging](https://www.ghacks.net/2026/10/26/google-updates-privacy-policy-to-let-gmail-and-photos-data-shape-ads-through-personal-intelligence/)"
+      },
+      "en": {
+        "title": "Google, your Gmail and your photos since 16 October 2026",
+        "summary": "What the new privacy policy does and does not say.",
+        "body": "On 16 October 2026 Google changed its privacy policy. Content from Gmail, Drive and Photos can now play a role in personalised ads, but only if you connect those services to AI features such as Personal Intelligence.\n\n## In Belgium\n\nPersonal Intelligence is currently not available in the European Economic Area, so not in Belgium. Check again if Google introduces the feature here.\n\n## Source\n\n[gHacks on the change](https://www.ghacks.net/2026/10/26/google-updates-privacy-policy-to-let-gmail-and-photos-data-shape-ads-through-personal-intelligence/)"
+      },
+      "cat": "privacy"
+    },
+    {
+      "id": "galaxy-ai",
+      "order": 3,
+      "date": "2026-12-12",
+      "nl": {
+        "title": "Galaxy AI: op je telefoon of in de cloud?",
+        "summary": "Zo houd je de AI-functies van Samsung op je eigen toestel.",
+        "body": "Galaxy AI is de verzamelnaam voor AI-functies van Samsung, zoals foto's bewerken, vertalen en helpen bij het schrijven. Sommige draaien op je telefoon, andere op servers.\n\n## Alles lokaal houden\n\n- Open Instellingen.\n- Kies Galaxy AI.\n- Zet Gegevens alleen op apparaat verwerken aan.\n\nSommige functies werken dan niet meer. De instelling geldt niet voor de apps Gemini of ChatGPT."
+      },
+      "en": {
+        "title": "Galaxy AI: on your phone or in the cloud?",
+        "summary": "How to keep Samsung's AI features on your own device.",
+        "body": "Galaxy AI is the name for Samsung's AI features, such as photo editing, translation and writing help. Some run on your phone, others on servers.\n\n## Keep everything local\n\n- Open Settings.\n- Choose Galaxy AI.\n- Turn on Process data only on device.\n\nSome features will stop working. The setting does not apply to the Gemini or ChatGPT apps."
+      },
+      "cat": "phones"
+    },
+    {
+      "id": "meta",
+      "order": 2,
+      "date": "2026-12-12",
+      "nl": {
+        "title": "Meta en wat je op andere websites doet",
+        "summary": "Waarom je advertenties ziet over iets dat je elders bekeek.",
+        "body": "Websites en apps kunnen aan Meta doorgeven wat je bekijkt en koopt. Meta gebruikt dat voor advertenties op Instagram en Facebook.\n\n## Wat veranderde in 2026\n\nIn de VS en enkele andere landen verdween de optie om die activiteit los te koppelen van je profiel. De EU valt buiten die uitrol.\n\n## Wat jij kunt doen\n\n- Open in het Accountcentrum de advertentievoorkeuren.\n- In de EU kun je kiezen voor minder gepersonaliseerde advertenties.\n\n## Bron\n\n[Over de wijziging bij Meta](https://unalsoft.com/blog/2026-07-18-meta-veri-ayari/en/)"
+      },
+      "en": {
+        "title": "Meta and what you do on other websites",
+        "summary": "Why you see ads about something you looked at elsewhere.",
+        "body": "Websites and apps can tell Meta what you view and buy. Meta uses that for ads on Instagram and Facebook.\n\n## What changed in 2026\n\nIn the US and some other countries, the option to disconnect that activity from your profile was removed. The EU is outside that rollout.\n\n## What you can do\n\n- Open ad preferences in Accounts Center.\n- In the EU you can choose less personalised ads.\n\n## Source\n\n[About the Meta change](https://unalsoft.com/blog/2026-07-18-meta-veri-ayari/en/)"
+      },
+      "cat": "privacy"
+    },
+    {
+      "id": "email",
+      "order": 1,
+      "date": "2026-12-12",
+      "nl": {
+        "title": "Veilige alternatieven voor Gmail en Outlook",
+        "summary": "Vier Europese e-maildiensten vergeleken.",
+        "body": "## De keuzes\n\n- Proton Mail (Zwitserland): gratis met 1 GB, of betalend. Een goede allrounder.\n- Tuta (Duitsland): gratis met 1 GB, of betalend. Versleutelt ook de onderwerpregel.\n- mailbox.org (Duitsland): ongeveer 1 euro per maand. Werkt met gewone mailprogramma's.\n- Posteo (Duitsland): ongeveer 1 euro per maand. Eenvoudig en goedkoop.\n\n## Goed om te weten\n\nNiet elk bericht is automatisch end-to-end versleuteld. Een mail naar iemand met Gmail kan bij Google gelezen worden, tenzij je hem met een wachtwoord beveiligt.\n\n## Links\n\n[Proton](https://proton.me/mail), [Tuta](https://tuta.com), [mailbox.org](https://mailbox.org), [Posteo](https://posteo.de)"
+      },
+      "en": {
+        "title": "Safer alternatives to Gmail and Outlook",
+        "summary": "Four European email services compared.",
+        "body": "## The options\n\n- Proton Mail (Switzerland): free with 1 GB, or paid. A good all-rounder.\n- Tuta (Germany): free with 1 GB, or paid. Also encrypts the subject line.\n- mailbox.org (Germany): about 1 euro per month. Works with normal mail programs.\n- Posteo (Germany): about 1 euro per month. Simple and cheap.\n\n## Good to know\n\nNot every message is automatically end-to-end encrypted. A mail to someone on Gmail can be read on Google's side unless you protect it with a password.\n\n## Links\n\n[Proton](https://proton.me/mail), [Tuta](https://tuta.com), [mailbox.org](https://mailbox.org), [Posteo](https://posteo.de)"
+      },
+      "cat": "email"
+    }
+  ]
+}
