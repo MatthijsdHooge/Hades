@@ -1,15 +1,5 @@
 # Cyber Secure
 
-## Put it online
-1. Create a **public** repository, for example `cyber-secure` (GitHub Free needs a public repository for Pages).
-2. Upload everything in this folder, including the `fonts` folder.
-3. Repository **Settings > Pages**: deploy from branch `main`, folder `/ (root)`.
-
-- Website: `https://USERNAME.github.io/cyber-secure/`
-- Writers page: `https://USERNAME.github.io/cyber-secure/write.html`
-
-The website has no link to the writers page.
-
 ## Who can publish
 The writers page is not secret. Anyone who finds the address can open it, but publishing needs a GitHub token with write access to this repository.
 
